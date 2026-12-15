@@ -1,2 +1,4 @@
 redis:7.4.1
 openclaw/openclaw:2026.12.11
+nginx:1.30.9-alpine
+authelia/authelia:4.39.28
